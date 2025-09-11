@@ -129,28 +129,3 @@ int main()
 
 	return 0;
 }
-
----- - MENU----------
-Drinks------------$2
-Sandwiches-------- - $4
-How many drinks ? 1
-How many sandwiches ? 1
-Total = 6
-Enter the values a, b, c, and h for the triangle : 1
-1
-1
-1
-Enter the length and width of the rectangle : 1
-1
-
-Triangle
-Area........................0
-Perimeter...................3
-Rectangle
-Area........................1
-Perimeter...................4
-Enter the temperature in fahrenheit : 1
-1 degrees F is - 17 degrees C
-Enter a 3 digit int number : 123
-The total of 3 digits 123 is 6
-
